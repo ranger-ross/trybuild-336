@@ -1,0 +1,7 @@
+error[E0308]: mismatched types
+ --> tests/ui/basic.rs:2:18
+  |
+2 |     let x: u32 = "hello";
+  |            ---   ^^^^^^^ expected `u32`, found `&str`
+  |            |
+  |            expected due to this

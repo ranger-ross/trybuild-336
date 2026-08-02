@@ -1,0 +1,14 @@
+[package]
+name = "trybuild-test"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+foo = []
+
+[dependencies]
+
+[dev-dependencies]
+# trybuild = "1.0.118"
+trybuild = { path = "../trybuild"}
